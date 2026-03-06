@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../../../../../source/repos/section01/Ex010301/Ex010301.vcxproj" Id="66232022-32da-4573-9597-c7f08ee8097f" />
+  <Project Path="ConsoleApplication1/ConsoleApplication1.vcxproj" Id="ac4f0868-76c8-468b-8f3b-e45f13a5c883" />
+  <Project Path="ConsoleApplication2/ConsoleApplication2.vcxproj" Id="790869ed-faef-447d-86a4-30984384f676" />
+</Solution>
